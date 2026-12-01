@@ -17,7 +17,7 @@ jupyter:
 [Run this notebook on Colab](https://colab.research.google.com/github/AllenDowney/YouWouldChooseNow/blob/main/notebooks/voting_rights_appendix.ipynb)
 
 This notebook is supporting material for [*You Would Choose Now: Measuring America's Progress Toward Fairness and Tolerance*](https://leanpub.com/ywcn).
-It goes with the *Voting rights* section of the chapter on equal opportunity.
+It goes with the *Voting rights* section of the chapter on equal representation.
 
 The gap between Black and White turnout nearly closed in 2008 and 2012, when Barack Obama was on the ballot, and has reopened since.
 In 2013, the Supreme Court's decision in *Shelby County v. Holder* ended the requirement that states and counties with a history of discrimination get federal approval before changing their voting rules ("preclearance").
