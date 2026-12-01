@@ -19,6 +19,9 @@ jupyter:
 This notebook is supporting material for [*You Would Choose Now: Measuring America's Progress Toward Fairness and Tolerance*](https://leanpub.com/ywcn).
 It walks through the primary time series model used in the book.
 
+If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=ywcn) is an introduction for people with no programming experience.
+It's free to read online, and the PDF and EPUB are on LeanPub.
+
 The notebook presents a series of models building toward the time series model used in the book.
 We start with purely descriptive stats -- yearly weighted proportions -- then fit a sequence of Bayesian models on the logit scale: a linear trend, a first-order random walk, a second-order random walk (RW2), and finally the time series model (RW2 with year-level overdispersion).
 

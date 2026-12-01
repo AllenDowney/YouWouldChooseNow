@@ -19,6 +19,9 @@ jupyter:
 This notebook is supporting material for [*You Would Choose Now: Measuring America's Progress Toward Fairness and Tolerance*](https://leanpub.com/ywcn).
 It goes with the *Voting rights* section of the chapter on equal representation.
 
+If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=ywcn) is an introduction for people with no programming experience.
+It's free to read online, and the PDF and EPUB are on LeanPub.
+
 The gap between Black and White turnout nearly closed in 2008 and 2012, when Barack Obama was on the ballot, and has reopened since.
 In 2013, the Supreme Court's decision in *Shelby County v. Holder* ended the requirement that states and counties with a history of discrimination get federal approval before changing their voting rules ("preclearance").
 Did the end of preclearance cause the gap to reopen?

@@ -19,6 +19,9 @@ jupyter:
 This notebook is supporting material for [*You Would Choose Now: Measuring America's Progress Toward Fairness and Tolerance*](https://leanpub.com/ywcn).
 It walks through the period–cohort models from the talk, using the same General Social Survey item as the time series model appendix: sexual relations between two adults of the same sex.
 
+If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=ywcn) is an introduction for people with no programming experience.
+It's free to read online, and the PDF and EPUB are on LeanPub.
+
 The outcome is the percent saying such relations are wrong to any degree (GSS response codes 1–3: always wrong, almost always wrong, or wrong only sometimes).
 We start from weighted cohort × survey-year cells, look at the raw trajectories, then fit an additive period–cohort model with second-order random walks on cohort and period plus year-level overdispersion (no separate age effect: age is implied by survey year and birth cohort).
 Finally we fit a separate time series model within each birth decade, so you can compare the shared period–cohort surface to decade-specific trends.

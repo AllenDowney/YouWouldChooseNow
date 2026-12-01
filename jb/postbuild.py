@@ -13,7 +13,9 @@ and the theme writes no canonical link. This script:
 - collapses the doubled title on the landing page (the theme writes "<page> - <site>",
   which is "You Would Choose Now - You Would Choose Now" when they match);
 - adds a canonical link and og:url to each page. Pages in CANONICAL_ELSEWHERE
-  point to the original (the blog posts first appeared on Substack);
+  point to the original (none here);
+- adds descriptions to the notebook pages (DESCRIPTIONS);
+- adds the cover as og:image where the theme sets none (for link previews);
 - makes og:image an absolute URL, which link previews need;
 - adds the page-view counter (greenteapress.com/gh.gif, counted from the
   greenteapress.com access logs; no cookies, no third party).
@@ -28,6 +30,14 @@ BASE = '/YouWouldChooseNow'
 SITE = ORIGIN + BASE
 
 CANONICAL_ELSEWHERE = {}
+
+# Descriptions for the notebook pages, which have no frontmatter (adding a
+# frontmatter cell to the published notebook would show up on Colab).
+DESCRIPTIONS = {
+    'voting-rights-appendix': 'Voting rights after Shelby County: did voting restrictions and the end of preclearance reopen the Black–White turnout gap? Voter files, CPS and CES data.',
+}
+
+COVER = 'https://allendowney.com/ywcn-cover.png'
 
 COUNTER = ('<script>new Image().src="https://greenteapress.com/gh.gif?u="+encodeURIComponent(location.href)'
            '+"&r="+encodeURIComponent(document.referrer)</script>')
@@ -46,6 +56,15 @@ def fix_page(path, slug):
     s = DOUBLED.sub(r'\1\2\3', s)
     s = re.sub(r'(<meta (?:property="og:image"|name="image") content=")' + re.escape(BASE) + r'/+',
                r'\g<1>' + SITE + '/', s)
+    if slug in DESCRIPTIONS:
+        # The theme gives these pages the project's description; replace it.
+        d = DESCRIPTIONS[slug]
+        s, n = re.subn(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*',
+                       lambda m: m.group(1) + d, s)
+        if n == 0:
+            s = s.replace('</head>', f'<meta name="description" content="{d}"/></head>', 1)
+    if 'property="og:image"' not in s:
+        s = s.replace('</head>', f'<meta property="og:image" content="{COVER}"/></head>', 1)
     canonical = CANONICAL_ELSEWHERE.get(slug, page_url(slug))
     if 'rel="canonical"' not in s:
         tags = f'<link rel="canonical" href="{canonical}"/><meta property="og:url" content="{canonical}"/>'

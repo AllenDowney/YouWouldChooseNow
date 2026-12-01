@@ -29,3 +29,5 @@ These Jupyter notebooks walk through the statistical models and analyses used in
 - [**Time series models**](https://colab.research.google.com/github/AllenDowney/YouWouldChooseNow/blob/main/notebooks/time_series_model_appendix.ipynb) — estimate changes over time
 - [**Period–cohort models**](https://colab.research.google.com/github/AllenDowney/YouWouldChooseNow/blob/main/notebooks/period_cohort_model_appendix.ipynb) — estimate the contributions of the period and cohort components
 - [**Voting rights after *Shelby County***](voting_rights_appendix.ipynb) — did voting restrictions and the end of preclearance reopen the racial turnout gap? Read it here, or [run it on Colab](https://colab.research.google.com/github/AllenDowney/YouWouldChooseNow/blob/main/notebooks/voting_rights_appendix.ipynb)
+
+If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=ywcn) is an introduction for people with no programming experience. It's free to read online, and the PDF and EPUB are on LeanPub.

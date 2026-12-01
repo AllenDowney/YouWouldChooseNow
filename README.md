@@ -31,6 +31,8 @@ Technical appendices that walk through the models and analyses used in the book.
 - [**Period–cohort models**](https://colab.research.google.com/github/AllenDowney/YouWouldChooseNow/blob/main/notebooks/period_cohort_model_appendix.ipynb) — additive period–cohort surface and decade-specific time series models on the same outcome
 - [**Voting rights after *Shelby County***](https://colab.research.google.com/github/AllenDowney/YouWouldChooseNow/blob/main/notebooks/voting_rights_appendix.ipynb) — the reopening of the White–Black turnout gap since 2012, whether it changed when states adopted or dropped voting restrictions, and a replication of a published study of the end of preclearance, using voter files, the CPS and the CES
 
+If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=ywcn) is an introduction for people with no programming experience. It's free to read online, and the PDF and EPUB are on LeanPub.
+
 Jupytext Markdown (`.md`) is the canonical notebook source; `.ipynb` files are generated for Colab.
 
 ### Other contents
